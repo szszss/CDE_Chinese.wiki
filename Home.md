@@ -1,1 +1,1 @@
-Welcome to the CDE_Chinese wiki!
+项目中的Wiki列出了一些有争议的问题,以及备忘录 - 对某些地方为什么这么翻译的解释.
